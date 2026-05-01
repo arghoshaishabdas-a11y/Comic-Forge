@@ -1,0 +1,7 @@
+echo "# Comic-Forge" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/arghoshaishabdas-a11y/Comic-Forge.git
+git push -u origin main
